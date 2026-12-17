@@ -1,0 +1,157 @@
+<!DOCTYPE html>      <!-- Type du document : HTML -->
+<html lang="fr">      <!-- Page en français -->
+
+<head>      <!-- Infos de la page, non affichées -->
+  <meta charset="UTF-8">      <!-- Pour afficher les accents -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">      <!-- Adapte la page au téléphone -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <title>SiteWeb Tuto - Couleurs</title>      <!-- Titre de l'onglet -->
+  <link rel="stylesheet" href="style.css">      <!-- Relie le fichier de style -->
+</head>
+
+
+<body>      <!-- Tout ce qui s'affiche -->
+
+  <header>      <!-- En-tête : logo et menu -->
+    <div class="centre menu-haut">      <!-- Zone centrée : logo à gauche, menu à droite -->
+      <a class="logo" href="index.html">SiteWeb<span>Tuto</span></a>      <!-- Logo, lien vers l'accueil -->
+      <nav>      <!-- Menu : liens vers les pages -->
+        <a href="index.html">Accueil</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="couleurs.html" class="actif">Couleurs</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <div class="intro">      <!-- Titre et phrase d'intro de la page -->
+    <div class="centre">
+      <h1>Les couleurs</h1>      <!-- Titre principal -->
+      <p>Un écran fabrique ses couleurs en mélangeant du rouge, du vert et du bleu.</p>
+    </div>
+  </div>
+
+
+  <main>      <!-- Partie principale de la page -->
+
+    <section>      <!-- Partie : écrire une couleur -->
+      <div class="centre">
+        <h2>Trois façons d'écrire une couleur</h2>
+
+        <p class="description">Ces trois lignes donnent exactement le même rouge.</p>
+
+        <pre>color: red;
+color: #FF0000;
+color: rgb(255, 0, 0);</pre>
+
+        <div class="tableau">      <!-- Cadre du tableau -->
+          <table>      <!-- Le tableau -->
+            <tr>      <!-- Une ligne -->
+              <th>Format</th>
+              <th>Exemple</th>
+              <th>Explication</th>
+            </tr>
+
+            <tr>
+              <td>Un nom</td>
+              <td><code>red</code></td>
+              <td>Environ 140 noms en anglais</td>
+            </tr>
+
+            <tr>
+              <td>Hexadécimal</td>
+              <td><code>#FF0000</code></td>
+              <td># puis rouge, vert, bleu, chacun de 00 à FF</td>
+            </tr>
+
+            <tr>
+              <td>RVB</td>
+              <td><code>rgb(255, 0, 0)</code></td>
+              <td>Rouge, vert, bleu, chacun de 0 à 255</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="astuce">      <!-- Encadré jaune -->
+          <p>255 tient sur un octet (8 bits) : 11111111 en binaire, FF en hexadécimal. On retrouve l'hexadécimal dans les adresses MAC et IPv6.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : la palette -->
+      <div class="centre">
+        <h2>La palette du site</h2>
+
+        <p class="description">Passe la souris sur une couleur pour voir son code.</p>
+
+        <div class="cartes">      <!-- Groupe de cases côte à côte -->
+          <div class="case-couleur">      <!-- Une case : couleur et nom, le code apparaît au survol -->
+            <div class="echantillon bleu"></div>
+            <p>Bleu
+              <span class="code-couleur"><code>#2b50ff</code></span>
+            </p>
+          </div>
+
+          <div class="case-couleur">
+            <div class="echantillon jaune"></div>
+            <p>Jaune
+              <span class="code-couleur"><code>#ffd84d</code></span>
+            </p>
+          </div>
+
+          <div class="case-couleur">
+            <div class="echantillon corail"></div>
+            <p>Corail
+              <span class="code-couleur"><code>#ff6b57</code></span>
+            </p>
+          </div>
+
+          <div class="case-couleur">
+            <div class="echantillon menthe"></div>
+            <p>Menthe
+              <span class="code-couleur"><code>#2ed8a3</code></span>
+            </p>
+          </div>
+
+          <div class="case-couleur">
+            <div class="echantillon nuit"></div>
+            <p>Bleu nuit
+              <span class="code-couleur"><code>#0e1a2b</code></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : le contraste -->
+      <div class="centre">
+        <h2>Bien choisir ses couleurs</h2>
+
+        <p class="description">Un texte doit rester lisible : foncé sur clair, ou l'inverse. On évite deux couleurs proches.</p>
+
+        <div class="colonnes">      <!-- Deux colonnes côte à côte -->
+          <div class="colonne">
+            <p class="petit-titre">Bon contraste</p>
+            <div class="bon-contraste">Ce texte se lit facilement.</div>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Mauvais contraste</p>
+            <div class="mauvais-contraste">Ce texte est difficile à lire.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>      <!-- Pied de page -->
+    <div class="centre">
+      <p>SiteWeb Tuto, projet de 1re année, IUT Réseaux et Télécoms</p>
+    </div>
+  </footer>
+
+</body>
+</html>

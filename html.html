@@ -1,0 +1,286 @@
+<!DOCTYPE html>      <!-- Type du document : HTML -->
+<html lang="fr">      <!-- Page en français -->
+
+<head>      <!-- Infos de la page, non affichées -->
+  <meta charset="UTF-8">      <!-- Pour afficher les accents -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">      <!-- Adapte la page au téléphone -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <title>SiteWeb Tuto - HTML</title>      <!-- Titre de l'onglet -->
+  <link rel="stylesheet" href="style.css">      <!-- Relie le fichier de style -->
+</head>
+
+
+<body>      <!-- Tout ce qui s'affiche -->
+
+  <header>      <!-- En-tête : logo et menu -->
+    <div class="centre menu-haut">      <!-- Zone centrée : logo à gauche, menu à droite -->
+      <a class="logo" href="index.html">SiteWeb<span>Tuto</span></a>      <!-- Logo, lien vers l'accueil -->
+      <nav>      <!-- Menu : liens vers les pages -->
+        <a href="index.html">Accueil</a>
+        <a href="html.html" class="actif">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="couleurs.html">Couleurs</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <div class="intro">      <!-- Titre et phrase d'intro de la page -->
+    <div class="centre">
+      <h1>Le HTML</h1>      <!-- Titre principal -->
+      <p>HTML veut dire HyperText Markup Language. C'est le langage qui décrit le contenu d'une page.</p>
+    </div>
+  </div>
+
+
+  <main>      <!-- Partie principale de la page -->
+
+    <section>      <!-- Partie : la balise -->
+      <div class="centre">
+        <h2>Une balise, c'est quoi ?</h2>
+
+        <p class="description">Une balise s'écrit entre &lt; et &gt;. Elle va souvent par deux : une ouvrante et une fermante.</p>
+
+        <pre>&lt;a href="css.html"&gt;Aller au CSS&lt;/a&gt;</pre>
+
+        <div class="cartes">      <!-- Groupe de cartes côte à côte -->
+          <div class="carte">      <!-- Une carte : titre et texte -->
+            <h3><code>&lt;a&gt;</code></h3>
+            <p>La balise ouvrante : le type d'élément.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>href="css.html"</code></h3>
+            <p>Un attribut : un nom et une valeur entre guillemets.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>Aller au CSS</code></h3>
+            <p>Le contenu, qui s'affiche dans la page.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>&lt;/a&gt;</code></h3>
+            <p>La balise fermante, avec un / en plus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : le squelette -->
+      <div class="centre">
+        <h2>Le squelette d'une page</h2>
+
+        <div class="colonnes">      <!-- Deux colonnes côte à côte -->
+          <div class="colonne">
+            <pre> &lt;!DOCTYPE html&gt;
+              
+                  &lt;html lang="fr"&gt;
+                  &lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;title&gt;Ma page&lt;/title&gt;
+                    &lt;link rel="stylesheet" href="style.css"&gt;
+                  &lt;/head&gt;
+                  &lt;body&gt;
+                    &lt;!-- le contenu --&gt;
+                    &lt;h1&gt;Bienvenue&lt;/h1&gt;
+                    &lt;p&gt;Mon premier texte.&lt;/p&gt;
+                  &lt;/body&gt;
+                  &lt;/html&gt;</pre>
+          </div>
+
+          <div class="colonne">
+            <div class="tableau">      <!-- Cadre du tableau -->
+              <table>      <!-- Le tableau -->
+                <tr>      <!-- Une ligne -->
+                  <th>Ligne</th>
+                  <th>Rôle</th>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;!DOCTYPE html&gt;</code></td>
+                  <td>Page HTML moderne</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;html lang&gt;</code></td>
+                  <td>La page, en français</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;head&gt;</code></td>
+                  <td>Infos non affichées</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;meta charset&gt;</code></td>
+                  <td>Pour les accents</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;title&gt;</code></td>
+                  <td>Titre de l'onglet</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;link&gt;</code></td>
+                  <td>Relie le CSS</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;body&gt;</code></td>
+                  <td>Ce qui s'affiche</td>
+                </tr>
+
+                <tr>
+                  <td><code>&lt;!-- --&gt;</code></td>
+                  <td>Commentaire</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : la structure -->
+      <div class="centre">
+        <h2>Organiser la page</h2>
+
+        <p class="description">Passe la souris sur la maquette.</p>
+
+        <div class="colonnes">      <!-- Maquette à gauche, code à droite -->
+          <div class="colonne">
+            <div class="resultat">      <!-- Maquette d'une page -->
+              <div class="bloc-maquette">header : l'en-tête</div>
+
+              <div class="bloc-maquette">nav : le menu</div>
+
+              <div class="bloc-maquette">      <!-- Bloc qui change de couleur au survol -->
+                main : le contenu
+                <div class="bloc-maquette">section : une partie</div>
+              </div>
+
+              <div class="bloc-maquette">footer : le bas de page</div>
+            </div>
+          </div>
+
+          <div class="colonne">
+            <pre> &lt;body&gt;
+                  &lt;header&gt; ... &lt;/header&gt;
+                  &lt;nav&gt; ... &lt;/nav&gt;
+                  &lt;main&gt;
+                    &lt;section&gt; ... &lt;/section&gt;
+                  &lt;/main&gt;
+                  &lt;footer&gt; ... &lt;/footer&gt;
+                  &lt;/body&gt;</pre>
+          </div>
+        </div>
+
+        <div class="tableau">
+          <table>
+            <tr>
+              <th>Balise</th>
+              <th>Rôle</th>
+            </tr>
+
+            <tr>
+              <td><code>&lt;div&gt;</code></td>
+              <td>Un bloc pour regrouper et styler des éléments</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;span&gt;</code></td>
+              <td>Un morceau de texte à styler dans une phrase</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : texte, listes, liens -->
+      <div class="centre">
+        <h2>Texte, listes et liens</h2>
+
+        <div class="colonnes">
+          <div class="colonne">
+            <p class="petit-titre">Code</p>
+            <pre> &lt;h2&gt;Un titre&lt;/h2&gt;
+                  &lt;p&gt;Du texte &lt;strong&gt;important&lt;/strong&gt;.&lt;/p&gt;
+                  &lt;ul&gt;
+                    &lt;li&gt;Routeur&lt;/li&gt;
+                    &lt;li&gt;Switch&lt;/li&gt;
+                  &lt;/ul&gt;
+                  &lt;a href="https://example.com"&gt;Un lien&lt;/a&gt;</pre>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Résultat</p>
+            <div class="resultat">      <!-- Le résultat affiché -->
+              <h3>Un titre</h3>
+              <p>Du texte <strong>important</strong>.</p>
+              <ul>
+                <li>Routeur</li>
+                <li>Switch</li>
+              </ul>
+              <a href="https://example.com">Un lien</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tableau">
+          <table>
+            <tr>
+              <th>Balise</th>
+              <th>Rôle</th>
+            </tr>
+
+            <tr>
+              <td><code>&lt;h1&gt; à &lt;h6&gt;</code></td>
+              <td>Titres, du plus grand au plus petit</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;p&gt;</code></td>
+              <td>Paragraphe</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;strong&gt;</code></td>
+              <td>Texte important, en gras</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;ul&gt; &lt;li&gt;</code></td>
+              <td>Liste à puces et ses éléments</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;a href&gt;</code></td>
+              <td>Lien vers une page ou un site</td>
+            </tr>
+
+            <tr>
+              <td><code>&lt;img src alt&gt;</code></td>
+              <td>Image : src est le chemin, alt la description</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="astuce">      <!-- Encadré jaune -->
+          <p><code>class</code> peut servir sur plusieurs éléments, <code>id</code> doit être unique. On s'en sert pour les styler en CSS.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>      <!-- Pied de page -->
+    <div class="centre">
+      <p>SiteWeb Tuto, projet de 1re année, IUT Réseaux et Télécoms</p>
+    </div>
+  </footer>
+
+</body>
+</html>

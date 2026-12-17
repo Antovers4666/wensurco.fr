@@ -1,0 +1,421 @@
+/* style.css : le style de toutes les pages du site */
+
+
+
+/* ===== 1. Base : réglages de toute la page ===== */
+
+* {
+  box-sizing: border-box;  /* le padding compte dans la largeur */
+}
+
+body {
+  margin: 0;                                  /* pas de marge autour de la page */
+  font-family: Arial, Helvetica, sans-serif;  /* police du texte */
+  font-size: 17px;                            /* taille du texte */
+  line-height: 1.6;                           /* espace entre les lignes */
+  color: #0e1a2b;                             /* couleur du texte */
+  background: #f6f8fb;                        /* couleur de fond */
+}
+
+/* Les trois niveaux de titres */
+h1, h2, h3 {
+  margin: 0 0 12px 0;  /* espace sous le titre */
+  line-height: 1.2;    /* lignes plus serrées */
+}
+
+h1 {
+  font-size: 46px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+/* Les paragraphes */
+p {
+  margin: 0 0 14px 0;  /* espace sous le paragraphe */
+}
+
+/* Les liens */
+a {
+  color: #2b50ff;  /* liens en bleu */
+}
+
+/* Un bout de code dans une phrase */
+code {
+  font-family: Consolas, "Courier New", monospace;  /* police de code */
+  font-size: 15px;
+  background: #e6ebf3;                              /* fond gris clair */
+  padding: 2px 6px;                                 /* espace dans la boîte */
+  border-radius: 5px;                               /* coins arrondis */
+}
+
+/* Un bloc de code (fond sombre) */
+pre {
+  margin: 0 0 16px 0;
+  padding: 16px;
+  background: #0e1a2b;
+  color: #e6ecf5;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 15px;
+  border-radius: 12px;
+  overflow-x: auto;     /* barre de défilement si trop large */
+}
+
+
+
+/* ===== 2. Mise en page ===== */
+
+/* Centre le contenu au milieu de la page */
+.centre {
+  max-width: 1000px;  /* largeur maximale */
+  margin: 0 auto;     /* centré : haut-bas 0, gauche-droite auto */
+  padding: 0 20px;    /* espace sur les côtés */
+}
+
+/* Une partie de la page, séparée par un trait */
+section {
+  padding: 40px 0;
+  border-top: 1px solid #dde3ec;  /* trait en haut */
+}
+
+/* Le texte gris sous un titre h2 */
+.description {
+  max-width: 680px;
+  color: #5a6678;
+}
+
+/* Deux colonnes côte à côte */
+.colonnes {
+  display: flex;      /* place les colonnes côte à côte */
+  flex-wrap: wrap;    /* passe à la ligne si pas de place */
+  gap: 24px;          /* espace entre les colonnes */
+  margin-bottom: 16px;
+}
+
+/* Une colonne */
+.colonne {
+  flex: 1 1 320px;  /* s'adapte, 320px de base */
+  min-width: 0;     /* peut devenir plus étroite que son contenu */
+}
+
+/* Petit titre en majuscules (Code, Résultat...) */
+.petit-titre {
+  margin: 0 0 6px 0;
+  font-size: 13px;
+  font-weight: bold;         /* texte en gras */
+  text-transform: uppercase; /* majuscules */
+  letter-spacing: 1px;       /* espace entre les lettres */
+  color: #5a6678;
+}
+
+/* Cadre blanc qui montre le résultat d'un code */
+.resultat {
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+
+
+/* ===== 3. En-tête et menu ===== */
+
+/* Le haut de la page */
+header {
+  background: white;
+  border-bottom: 1px solid #dde3ec;  /* trait en bas */
+}
+
+/* Logo à gauche, menu à droite */
+.menu-haut {
+  display: flex;
+  justify-content: space-between;  /* un à chaque bout */
+  align-items: center;             /* centrés en hauteur */
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+/* Le logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0e1a2b;
+  text-decoration: none;  /* pas de soulignement */
+}
+
+/* Le mot Tuto du logo, surligné en jaune */
+.logo span {
+  background: #ffd84d;
+  padding: 0 6px;
+  border-radius: 5px;
+}
+
+/* Les liens du menu, côte à côte */
+nav {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Un lien du menu */
+nav a {
+  color: #5a6678;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.2s;  /* changement en douceur */
+}
+
+/* Lien du menu sous la souris */
+nav a:hover {
+  background: #e6ebf3;
+  color: #0e1a2b;
+}
+
+/* Lien de la page où l'on se trouve */
+nav a.actif {
+  background: #2b50ff;
+  color: white;
+}
+
+
+
+/* ===== 4. Intro : le titre en haut de chaque page ===== */
+
+.intro {
+  padding: 56px 0 44px 0;  /* haut, droite, bas, gauche */
+}
+
+.intro p {
+  max-width: 640px;
+  font-size: 20px;
+  color: #5a6678;
+}
+
+/* Mot surligné en jaune */
+.surligne {
+  background: #ffd84d;
+  padding: 0 8px;
+  border-radius: 6px;
+}
+
+
+
+/* ===== 5. Cartes, tableaux et astuces ===== */
+
+/* Groupe de cartes côte à côte */
+.cartes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Une carte */
+.carte {
+  flex: 1 1 260px;
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 2px 6px #0276dc;  /* ombre légère */
+  transition: transform 0.2s;
+}
+
+/* Carte sous la souris : elle monte un peu */
+.carte:hover {
+  transform: translateY(-4px);
+}
+
+.carte p {
+  margin-bottom: 0;
+}
+
+/* Carte qui est un lien (page d'accueil) */
+a.carte {
+  color: #0e1a2b;
+  text-decoration: none;
+}
+
+a.carte h3 {
+  color: #2b50ff;
+}
+
+/* Cadre du tableau */
+.tableau {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;  /* les bordures se touchent */
+}
+
+th, td {
+  text-align: left;                /* texte aligné à gauche */
+  padding: 10px 14px;
+  border-bottom: 1px solid #dde3ec;
+}
+
+/* Ligne de titres du tableau */
+th {
+  background: #0e1a2b;
+  color: white;
+}
+
+/* Encadré jaune pour une astuce */
+.astuce {
+  padding: 14px 18px;
+  background: #fff6cf;
+  border: 1px solid #efd869;
+  border-radius: 10px;
+}
+
+.astuce p {
+  margin: 0;
+}
+
+/* Le bas de la page */
+footer {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 15px;
+  color: #5a6678;
+  border-top: 1px solid #dde3ec;
+}
+
+
+
+/* ===== 6. Exemples de la page HTML ===== */
+
+/* Un bloc de la maquette de page */
+.bloc-maquette {
+  background: #e8edff;
+  border: 2px dashed #2b50ff;  /* bordure en pointillés */
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  transition: background 0.2s;
+}
+
+.bloc-maquette:hover {
+  background: #b9c6ff;
+}
+
+
+
+/* ===== 7. Exemples de la page CSS ===== */
+
+/* Exemple : texte */
+.demo-texte {
+  color: #2b50ff;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: underline;  /* souligné */
+}
+
+/* Exemple : fond et bordure */
+.demo-fond {
+  background: #ffd84d;
+  border: 3px solid #0e1a2b;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* Exemple : blocs côte à côte */
+.demo-flex {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.petit-bloc {
+  background: #2b50ff;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+
+/* Exemple : effet au survol */
+.demo-survol {
+  background: #2b50ff;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;               /* la souris devient une main */
+  transition: background 0.3s;
+}
+
+.demo-survol:hover {
+  background: #0e1a2b;
+}
+
+
+
+/* ===== 8. Page Couleurs ===== */
+
+/* Une case de couleur */
+.case-couleur {
+  flex: 1 1 140px;
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 12px;
+  overflow: hidden;  /* coupe ce qui dépasse des coins */
+}
+
+/* Le carré de couleur en haut de la case */
+.echantillon {
+  height: 80px;  /* hauteur */
+}
+
+.case-couleur p {
+  margin: 0;
+  padding: 10px 14px;
+}
+
+/* Le code de la couleur : caché au départ */
+.code-couleur {
+  display: block;
+  visibility: hidden;  /* garde sa place sans être visible */
+}
+
+/* Il apparaît quand la souris est sur la case */
+.case-couleur:hover .code-couleur {
+  visibility: visible;
+}
+
+/* Les cinq couleurs */
+.bleu   { background: #2b50ff; }
+.jaune  { background: #ffd84d; }
+.corail { background: #ff6b57; }
+.menthe { background: #2ed8a3; }
+.nuit   { background: #0e1a2b; }
+
+/* Texte foncé sur fond blanc : lisible */
+.bon-contraste {
+  background: white;
+  color: #0e1a2b;
+  border: 1px solid #dde3ec;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+/* Texte gris clair sur fond blanc : illisible */
+.mauvais-contraste {
+  background: white;
+  color: #cfd6e0;
+  border: 1px solid #dde3ec;
+  border-radius: 10px;
+  padding: 16px;
+}

@@ -1,0 +1,441 @@
+<!DOCTYPE html>      <!-- Type du document : HTML -->
+<html lang="fr">      <!-- Page en français -->
+
+<head>      <!-- Infos de la page, non affichées -->
+  <meta charset="UTF-8">      <!-- Pour afficher les accents -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">      <!-- Adapte la page au téléphone -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <title>SiteWeb Tuto - CSS</title>      <!-- Titre de l'onglet -->
+  <link rel="stylesheet" href="style.css">      <!-- Relie le fichier de style -->
+</head>
+
+
+<body>      <!-- Tout ce qui s'affiche -->
+
+  <header>      <!-- En-tête : logo et menu -->
+    <div class="centre menu-haut">      <!-- Zone centrée : logo à gauche, menu à droite -->
+      <a class="logo" href="index.html">SiteWeb<span>Tuto</span></a>      <!-- Logo, lien vers l'accueil -->
+      <nav>      <!-- Menu : liens vers les pages -->
+        <a href="index.html">Accueil</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html" class="actif">CSS</a>
+        <a href="couleurs.html">Couleurs</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <div class="intro">      <!-- Titre et phrase d'intro de la page -->
+    <div class="centre">
+      <h1>Le CSS</h1>      <!-- Titre principal -->
+      <p>CSS veut dire Cascading Style Sheets. Un seul fichier, style.css, donne le style de toutes les pages.</p>
+    </div>
+  </div>
+
+
+  <main>      <!-- Partie principale de la page -->
+
+    <section>      <!-- Partie : la syntaxe -->
+      <div class="centre">
+        <h2>La syntaxe</h2>
+
+        <p class="description">Une règle CSS dit quels éléments on vise, puis ce qu'on change.</p>
+
+        <pre>h1 {
+  color: blue;
+  font-size: 40px;
+}</pre>
+
+        <div class="cartes">      <!-- Groupe de cartes côte à côte -->
+          <div class="carte">      <!-- Une carte : titre et texte -->
+            <h3><code>h1</code></h3>
+            <p>Le sélecteur : qui on vise.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>color</code></h3>
+            <p>La propriété : ce qu'on change.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>blue</code></h3>
+            <p>La valeur : le réglage.</p>
+          </div>
+
+          <div class="carte">
+            <h3><code>; { }</code></h3>
+            <p>Fin de ligne et début-fin de la règle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : les sélecteurs -->
+      <div class="centre">
+        <h2>Les sélecteurs</h2>
+
+        <div class="tableau">      <!-- Cadre du tableau -->
+          <table>      <!-- Le tableau -->
+            <tr>      <!-- Une ligne -->
+              <th>Type</th>
+              <th>Exemple</th>
+              <th>Éléments visés</th>
+            </tr>
+
+            <tr>
+              <td>Tous</td>
+              <td><code>* { }</code></td>
+              <td>Tous les éléments de la page</td>
+            </tr>
+
+            <tr>
+              <td>Une balise</td>
+              <td><code>p { }</code></td>
+              <td>Tous les paragraphes</td>
+            </tr>
+
+            <tr>
+              <td>Une classe</td>
+              <td><code>.carte { }</code></td>
+              <td>Ceux qui ont class="carte"</td>
+            </tr>
+
+            <tr>
+              <td>Balise et classe</td>
+              <td><code>a.carte { }</code></td>
+              <td>Les liens qui ont la classe carte</td>
+            </tr>
+
+            <tr>
+              <td>Plusieurs</td>
+              <td><code>h1, h2, h3 { }</code></td>
+              <td>Les trois types de titres</td>
+            </tr>
+
+            <tr>
+              <td>Dans un autre</td>
+              <td><code>nav a { }</code></td>
+              <td>Les liens dans le menu</td>
+            </tr>
+
+            <tr>
+              <td>Survol</td>
+              <td><code>.carte:hover { }</code></td>
+              <td>La carte sous la souris</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : texte, fond, bordures -->
+      <div class="centre">
+        <h2>Texte, fond et bordures</h2>
+
+        <div class="colonnes">
+          <div class="colonne">
+            <p class="petit-titre">Code</p>
+            <pre>.demo-texte {
+  color: #2b50ff;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: underline;
+}</pre>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Résultat</p>
+            <div class="resultat">      <!-- Le résultat affiché -->
+              <p class="demo-texte">Mon texte</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="colonnes">
+          <div class="colonne">
+            <p class="petit-titre">Code</p>
+            <pre>.demo-fond {
+  background: #ffd84d;
+  border: 3px solid #0e1a2b;
+  border-radius: 16px;
+  padding: 20px;
+}</pre>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Résultat</p>
+            <div class="resultat">      <!-- Le résultat affiché -->
+              <div class="demo-fond">Mon bloc</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tableau">
+          <table>
+            <tr>
+              <th>Propriété</th>
+              <th>Rôle</th>
+            </tr>
+
+            <tr>
+              <td><code>color</code></td>
+              <td>Couleur du texte</td>
+            </tr>
+
+            <tr>
+              <td><code>font-family</code></td>
+              <td>Police du texte</td>
+            </tr>
+
+            <tr>
+              <td><code>font-size</code></td>
+              <td>Taille du texte</td>
+            </tr>
+
+            <tr>
+              <td><code>font-weight</code></td>
+              <td>Épaisseur : normal ou bold</td>
+            </tr>
+
+            <tr>
+              <td><code>text-align</code></td>
+              <td>Alignement : left, center, right</td>
+            </tr>
+
+            <tr>
+              <td><code>text-decoration</code></td>
+              <td>Soulignement (none pour l'enlever)</td>
+            </tr>
+
+            <tr>
+              <td><code>text-transform: uppercase</code></td>
+              <td>Texte en majuscules</td>
+            </tr>
+
+            <tr>
+              <td><code>letter-spacing</code></td>
+              <td>Espace entre les lettres</td>
+            </tr>
+
+            <tr>
+              <td><code>line-height</code></td>
+              <td>Hauteur d'une ligne</td>
+            </tr>
+
+            <tr>
+              <td><code>background</code></td>
+              <td>Couleur de fond</td>
+            </tr>
+
+            <tr>
+              <td><code>border</code></td>
+              <td>Bordure : épaisseur, style, couleur</td>
+            </tr>
+
+            <tr>
+              <td><code>border-top, border-bottom</code></td>
+              <td>Bordure d'un seul côté</td>
+            </tr>
+
+            <tr>
+              <td><code>border-radius</code></td>
+              <td>Coins arrondis</td>
+            </tr>
+
+            <tr>
+              <td><code>box-shadow</code></td>
+              <td>Ombre</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : marges et placement -->
+      <div class="centre">
+        <h2>Marges, tailles et placement</h2>
+
+        <p class="description">Chaque élément est une boîte : le contenu, un <code>padding</code> autour, une bordure, puis une <code>margin</code>.</p>
+
+        <div class="colonnes">
+          <div class="colonne">
+            <p class="petit-titre">Code</p>
+            <pre>.demo-flex {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}</pre>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Résultat</p>
+            <div class="resultat">      <!-- Le résultat affiché -->
+              <div class="demo-flex">
+                <div class="petit-bloc">Bloc 1</div>
+                <div class="petit-bloc">Bloc 2</div>
+                <div class="petit-bloc">Bloc 3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tableau">
+          <table>
+            <tr>
+              <th>Propriété</th>
+              <th>Rôle</th>
+            </tr>
+
+            <tr>
+              <td><code>margin</code></td>
+              <td>Espace à l'extérieur de la boîte</td>
+            </tr>
+
+            <tr>
+              <td><code>padding</code></td>
+              <td>Espace à l'intérieur de la boîte</td>
+            </tr>
+
+            <tr>
+              <td><code>margin-bottom, padding-top, padding-bottom</code></td>
+              <td>Un seul côté de la boîte</td>
+            </tr>
+
+            <tr>
+              <td><code>width / max-width / min-width / height</code></td>
+              <td>Largeur / largeur max / largeur min / hauteur</td>
+            </tr>
+
+            <tr>
+              <td><code>display: flex</code></td>
+              <td>Place les éléments côte à côte</td>
+            </tr>
+
+            <tr>
+              <td><code>flex-wrap: wrap</code></td>
+              <td>Passe à la ligne s'il manque de la place</td>
+            </tr>
+
+            <tr>
+              <td><code>flex: 1 1 320px</code></td>
+              <td>Un élément qui s'adapte, avec 320px de base</td>
+            </tr>
+
+            <tr>
+              <td><code>gap</code></td>
+              <td>Espace entre les éléments</td>
+            </tr>
+
+            <tr>
+              <td><code>justify-content</code></td>
+              <td>Répartit sur la ligne (center, space-between...)</td>
+            </tr>
+
+            <tr>
+              <td><code>align-items</code></td>
+              <td>Aligne dans la hauteur</td>
+            </tr>
+
+            <tr>
+              <td><code>display: block / none</code></td>
+              <td>Prend toute la ligne / cache l'élément</td>
+            </tr>
+
+            <tr>
+              <td><code>overflow-x: auto</code></td>
+              <td>Barre de défilement si ça dépasse</td>
+            </tr>
+
+            <tr>
+              <td><code>overflow: hidden</code></td>
+              <td>Coupe ce qui dépasse</td>
+            </tr>
+
+            <tr>
+              <td><code>box-sizing: border-box</code></td>
+              <td>Le padding est compté dans la largeur</td>
+            </tr>
+
+            <tr>
+              <td><code>border-collapse: collapse</code></td>
+              <td>Les bordures d'un tableau se touchent</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>      <!-- Partie : les effets -->
+      <div class="centre">
+        <h2>Les effets</h2>
+
+        <p class="description">Passe la souris sur le bloc bleu.</p>
+
+        <div class="colonnes">
+          <div class="colonne">
+            <p class="petit-titre">Code</p>
+            <pre>.demo-survol {
+  background: #2b50ff;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.demo-survol:hover {
+  background: #0e1a2b;
+}</pre>
+          </div>
+
+          <div class="colonne">
+            <p class="petit-titre">Résultat</p>
+            <div class="resultat">      <!-- Le résultat affiché -->
+              <div class="demo-survol">Passe la souris ici</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tableau">
+          <table>
+            <tr>
+              <th>Ligne</th>
+              <th>Rôle</th>
+            </tr>
+
+            <tr>
+              <td><code>:hover</code></td>
+              <td>Style appliqué quand la souris est dessus</td>
+            </tr>
+
+            <tr>
+              <td><code>transition</code></td>
+              <td>Le changement se fait en douceur</td>
+            </tr>
+
+            <tr>
+              <td><code>cursor: pointer</code></td>
+              <td>La souris devient une main</td>
+            </tr>
+
+            <tr>
+              <td><code>transform: translateY(-4px)</code></td>
+              <td>Déplace l'élément (les cartes du site)</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>      <!-- Pied de page -->
+    <div class="centre">
+      <p>SiteWeb Tuto, projet de 1re année, IUT Réseaux et Télécoms</p>
+    </div>
+  </footer>
+
+</body>
+</html>
